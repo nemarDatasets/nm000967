@@ -1,0 +1,55 @@
+{
+  "TaskName": "lap",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 322.32,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis Medical Systems",
+  "ManufacturersModelName": "Brite MKII",
+  "FactsProvenance": {
+    "device": {
+      "Value": "Artinis Brite MKII (Artinis Medical Systems BV), acquisition software Oxysoft",
+      "Confidence": "stated",
+      "Source": "release README.md (sections fNIRS acquisition, Instrumentation); authors' BIDS script github.com/guevaracodina/laptrain code/BIDS/fnirs2bids_script.m",
+      "Quote": "Cortical hemodynamic signals were acquired using the Brite MKII system (Artinis Medical Systems BV, the Netherlands) ... fNIRS device: Brite MKII (Artinis Medical Systems BV); Acquisition software: Oxysoft"
+    },
+    "wavelengths": {
+      "Value": [
+        757.0,
+        843.0
+      ],
+      "Confidence": "stated",
+      "Source": "release README.md (fNIRS acquisition); /nirs/probe/wavelengths is [757, 843] in all 50 converted SNIRF files",
+      "Quote": "Wavelengths: 757 nm and 843 nm"
+    },
+    "sampling_frequency": {
+      "Value": 25.0,
+      "Confidence": "stated",
+      "Source": "release README.md (fNIRS acquisition); time vectors of all 50 converted SNIRF files: regular, 1 / median interval = 25.0 Hz",
+      "Quote": "Sampling rate: 25 Hz",
+      "Note": "21 other files of the release have a 75 Hz time vector; all 21 hold a duplicated signal and are not in this copy"
+    },
+    "channel_kinds": {
+      "Value": "raw CW intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), 24 pairs x 2 wavelengths",
+      "Confidence": "stated",
+      "Source": "measurementList of all 50 converted SNIRF files (dataType 1 in 48/48 entries, wavelengthIndex 1 and 2 for 24 each); the release's channels.tsv files",
+      "Quote": "S1-D1_757 NIRSCWAMPLITUDE 1 1 757 V"
+    },
+    "signal_unit": {
+      "Value": "V (release channels.tsv); the SNIRF files state no unit",
+      "Confidence": "stated",
+      "Source": "units column of the release's *_nirs_channels.tsv files (in lap01.zip and lap03.zip); SNIRF dataUnit absent in all 50 converted files",
+      "Quote": "name type source detector wavelength_nominal units / S1-D1_757 NIRSCWAMPLITUDE 1 1 757 V",
+      "Note": "this copy's channels.tsv gives units n/a because the SNIRF files carry no dataUnit; the release documents no calibration of the intensity values, which lie between 1.5e-05 and 0.95 (median |value| per file 0.011-0.21) in the 50 converted files"
+    },
+    "layout": {
+      "Value": "prefrontal; 10 sources, 8 detectors; 22 long (3 cm) + 2 short (1.5 cm) channels",
+      "Confidence": "stated",
+      "Source": "release README.md (fNIRS acquisition); short-channel identity from the README of the authors' code repository github.com/guevaracodina/laptrain",
+      "Quote": "10 dual-wavelength light sources; Wavelengths: 757 nm and 843 nm; 8 detectors; Sampling rate: 25 Hz; 22 long channels with 3 cm source-detector separation; 2 short channels with 1.5 cm separation | 24 channels; 3 (S03D01) and 24 (S10D08) are short-separation (1.5 cm), the other 22 are long (3 cm).",
+      "Note": "short channels S3-D1 and S10-D8. The SNIRF files store a flat schematic layout (z = 0), LengthUnit mm as tagged: distance 3.0 for 22 pairs and 1.0 for S3-D1 and S10-D8; not head positions. MNI probe coordinates are in the release file optodes_MNI_coordinates.csv (not converted)"
+    }
+  }
+}
