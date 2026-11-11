@@ -86,3 +86,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - 8 of the 30 subjects of the release (sub-11, sub-12, sub-21, sub-26 to sub-30) have no recording whose signal occurs once and are not in this copy; the 130 duplicated files are not included.
 - The authors' code repository (github.com/guevaracodina/laptrain) describes a Neurophotonics data descriptor of this release; no published version was found (Crossref and OpenAlex searches, November 2026).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_15186569/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.

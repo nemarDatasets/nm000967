@@ -1,0 +1,87 @@
+{
+ "id": "zenodo_15186569",
+ "qc_version": "qc-1",
+ "n_recordings": 50,
+ "n_read": 50,
+ "channels_per_recording": {
+  "48": 50
+ },
+ "n_subjects": 22,
+ "recordings_per_subject": {
+  "1": 1,
+  "2": 17,
+  "3": 1,
+  "4": 3
+ },
+ "channels_per_subject_max": {
+  "48": 22
+ },
+ "sources_used": {
+  "10": 50
+ },
+ "detectors_used": {
+  "8": 50
+ },
+ "sd_pairs": {
+  "24": 50
+ },
+ "wavelengths": {
+  "757,843": 50
+ },
+ "channel_types_total": {
+  "raw": 2400
+ },
+ "channel_type_sets": {
+  "raw:48": 50
+ },
+ "short_pairs": {
+  "24": 50
+ },
+ "short_how": {
+  "3D distance < 15 mm": 17,
+  "2D distance < 15 mm": 33
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-10/ses-02/nirs/sub-10_ses-02_task-lap_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "low SCI (z=-4.29)"
+   ]
+  },
+  {
+   "file": "sub-15/ses-03/nirs/sub-15_ses-03_task-lap_nirs.snirf",
+   "subject": "15",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-19/ses-01/nirs/sub-19_ses-01_task-resting_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "pct_channels_flat_gt50=22.92%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 3,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 2400,
+  "pct_channels_flat_gt50": 3.333,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.292,
+  "sci_median_of_recordings": 0.981787,
+  "cardiac_frac_median_of_recordings": 0.131655,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
