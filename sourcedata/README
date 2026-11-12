@@ -1,13 +1,13 @@
 # sourcedata of this private NEMAR copy
 
-## zenodo_15186569/: the original release, exactly as downloaded
+## zenodo_15186569/: source files and cleaned recording archives
 
 - Source: zenodo zenodo:15186569, DOI https://doi.org/10.5281/zenodo.15186569, URL https://doi.org/10.5281/zenodo.15186569
 - Title (repository metadata): Resident physician mental workload assessed with fNIRS
 - Retrieved: 2026-11-04T01:53:33Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 10 of 13 original files (458,303,721 of 25,353,656,895 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: zenodo_15186569/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 7, "repo_checksum_md5_match": 6}.
+- Files: nine source files are included (six cleaned recording archives and three unchanged source files), alongside the generated MANIFEST_masked.tsv. The three video archives are excluded; see EXCLUDED.tsv. Included source files retain their released relative paths; archives remain packed.
+- Checksums: zenodo_15186569/MANIFEST.tsv lists paths, bytes, sha256 and md5 for included files, including repository checksum information where applicable. MANIFEST_masked.tsv records the released and cleaned archive hashes.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 8 files) are not part of the release and are not included.
 
 ## Privacy screen of the original files

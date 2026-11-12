@@ -42,7 +42,7 @@ Functional near-infrared spectroscopy (fNIRS) files acquired at the beginning (0
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 50 of 50 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Source files included in this copy are described under sourcedata/; the released files remain available from the source repository.
 
 ## Data provenance
 
@@ -89,8 +89,8 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/zenodo_15186569/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/zenodo_15186569/: source files, including cleaned copies of six recording archives (see sourcedata/README for origin, changes, retrieval date, checksums, licence and exclusions).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
-- The 6 recording archives in sourcedata/zenodo_15186569/ (lap01-03.zip, resting01-03.zip) are cleaned copies with the author's contact e-mail removed (see sourcedata/README); all other files there are exactly as downloaded.
+- The 6 recording archives in sourcedata/zenodo_15186569/ (lap01-03.zip, resting01-03.zip) are cleaned copies with the author's contact e-mail removed (see sourcedata/README); the other included source files are unchanged. The directory also contains a generated manifest.
