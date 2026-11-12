@@ -517,6 +517,18 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     plan = load_plan(pid)
     row = load_row(plan['cid'])
     src = plan['local_path'].rstrip('/')
+    # Source-directory override (curation closeout, R56/R56a, 12 Nov 2026). OFF unless ENRICH_SOURCE_DIR is set. It only
+    # changes WHERE the original files are read from (a reviewed view directory, e.g. masked copies of released files);
+    # every inventory, hash, privacy screen and gate below runs unchanged on the files found there. ENRICH_SOURCE_NOTE
+    # (optional JSON) supplies the stated lines that describe the change: keys sourcedata_readme, changes, readme,
+    # readme_known_issues (lists of strings). Nothing in this function differs when ENRICH_SOURCE_DIR is unset.
+    src_note = {}
+    if os.environ.get('ENRICH_SOURCE_DIR', '').strip():
+        src = os.environ['ENRICH_SOURCE_DIR'].strip().rstrip('/')
+        if not os.path.isdir(src):
+            raise SystemExit(f'ENRICH_SOURCE_DIR is not a directory: {src}')
+        if os.environ.get('ENRICH_SOURCE_NOTE', '').strip():
+            src_note = json.load(open(os.environ['ENRICH_SOURCE_NOTE'].strip(), encoding='utf-8'))
     repo = (row.get('repository') or plan['cid'].split(':', 1)[0]).strip().lower().replace(' ', '')
     acc = plan['cid'].split(':', 1)[-1]
     srcname = re.sub(r'[^A-Za-z0-9._-]+', '_', f'{repo}_{acc}')
@@ -543,6 +555,8 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     conv_commit = summary.get('converter_commit')
     rep = {'id': pid, 'cid': plan['cid'], 'enrich_version': ENRICH_VERSION, 'source_dir': src, 'sourcedata_name': srcname,
            'converter_commit': conv_commit, 'tokens': len(tokens)}
+    if src != plan['local_path'].rstrip('/'):
+        rep['source_override'] = {'dir': src, 'note_keys': sorted(src_note)}
     # ---- originals
     files, markers, odd = inventory(src)
     rep['source_files'] = len(files)
@@ -692,6 +706,8 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                    'no_oa_pdf_location': 'no open-access PDF found', 'download_failed': 'PDF download failed',
                    'lookup_failed': 'licence lookup failed'}.get(paper.get('decision'), paper.get('decision'))) +
                f'). Citation: {paper.get("title") or ""}, {paper.get("journal") or ""} {paper.get("year") or ""}, https://doi.org/{paper["paper_doi"]}.', '']
+    if src_note.get('sourcedata_readme'):
+        sr += ['## Changes to the released files in this copy', ''] + [f'- {x}' for x in src_note['sourcedata_readme']] + ['']
     wfile(files_dir, 'sourcedata/README', '\n'.join(sr) + '\n')
     # ---- code/
     snap = f'{R6}/code/{conv_commit}/scripts'
@@ -853,6 +869,8 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                          'sourcedata/subject_map.tsv).')
         if not rep.get('amend_readded') and not rep.get('amend_removed'):
             entry[1] = f'  - sourcedata/{srcname}/ unchanged ({rep["sourcedata_files"]} files).'
+    if src_note.get('changes'):
+        entry = entry[:1] + [f'  - {x}' for x in src_note['changes']] + entry[2:]
     if changes:
         ch_new = '\n'.join(entry) + '\n\n' + changes.lstrip('\n')
     else:
@@ -868,6 +886,10 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         add.append(f'- sourcedata/paper/{paper["pdf"]}: open-access PDF of the paper ({paper["licence"]}).')
     elif paper.get('paper_doi'):
         add.append(f'- Paper (not included as PDF: licence/availability): https://doi.org/{paper["paper_doi"]}')
+    if src_note.get('readme'):
+        add += [f'- {x}' for x in src_note['readme']]
+    if src_note.get('readme_known_issues'):
+        readme = insert_known_issues(readme, src_note['readme_known_issues'])
     marker = '## Source data, code and quality checks'
     readme_new = (readme.split('\n' + marker)[0].rstrip('\n') if marker in readme else readme.rstrip('\n')) + '\n' + '\n'.join(add) + '\n'
     wfile(files_dir, 'README', readme_new)
@@ -893,6 +915,20 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     with open(os.path.join(stage, 'report.json'), 'w') as fh:
         json.dump(rep, fh, indent=1)
     return rep
+
+
+def insert_known_issues(readme, lines):
+    """append bullet lines at the end of the README '## Known issues' section (after its last non-blank line), unless a
+    line is already present; refuse when the README has no such section."""
+    rl = readme.split('\n')
+    try:
+        h = rl.index('## Known issues')
+    except ValueError:
+        raise SystemExit('ENRICH_SOURCE_NOTE readme_known_issues: README has no "## Known issues" section')
+    end = next((i for i in range(h + 1, len(rl)) if rl[i].startswith('## ')), len(rl))
+    last = max(i for i in range(h, end) if rl[i].strip())
+    new = [x for x in lines if x not in rl[h:end]]
+    return '\n'.join(rl[:last + 1] + new + rl[last + 1:])
 
 
 NAMES = f'{R6}/names/names.tsv'

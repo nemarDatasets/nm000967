@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/zenodo_15186569/: 6 recording archives added as cleaned copies (lap01-03.zip, resting01-03.zip): the contact e-mail address of the release author is removed (evidence_bundle.json; the mailto link in protocol.pdf); all other members byte-identical; the released archives are at Zenodo 15186569. Released and cleaned sha256 per archive in sourcedata/zenodo_15186569/MANIFEST_masked.tsv; MANIFEST.tsv, EXCLUDED.tsv and sourcedata/README updated.
+  - README Known issues: note on the source-detector distances of the stored 2-D layout positions.
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (3 files, 9,560 bytes; 9 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 5333f6fab6, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
