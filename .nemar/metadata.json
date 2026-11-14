@@ -1,0 +1,105 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Torres-Cuevas, Gerardo Enrique": {
+      "orcid": "0009-0007-6345-0104",
+      "affiliations": [
+        {
+          "name": "Hospital Central Dr. Ignacio Morones Prieto",
+          "identifier": "https://ror.org/01m7mrx20",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Martínez-Jiménez, Mario Aurelio": {
+      "orcid": "0000-0002-8905-849X",
+      "affiliations": [
+        {
+          "name": "Hospital Central Dr. Ignacio Morones Prieto",
+          "identifier": "https://ror.org/01m7mrx20",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Guevara, Edgar": {
+      "orcid": "0000-0002-2313-2810",
+      "affiliations": [
+        {
+          "name": "Universidad Autonoma de San Luis Potosi"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15186569",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.19442640",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000967",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000967",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS of workload during rest and laparoscopic training over a shift in resident physicians (Torres-Cuevas et al. 2026)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "741 MB (61 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".zip"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of the prefrontal cortex from resident physicians during a single continuous duty shift. Data were acquired at 0, 12 and 24 h, with an eyes-closed resting-state paradigm and a laparoscopic training task (Origami Box Folding Exercise) at each time point. This BIDS-NIRS copy contains raw continuous-wave intensity at 757 and 843 nm from 22 subjects, with 22 long and 2 short-separation channels, to study mental workload and fatigue.",
+  "methods_description": "Recordings were made with an Artinis Brite MKII system (Oxysoft software) at 25 Hz, using wavelengths of 757 and 843 nm. The probe covered the prefrontal cortex with 10 sources and 8 detectors, giving 22 long (3 cm) and 2 short (1.5 cm) channels. Each of three sessions (0, 12 and 24 h of a duty shift) included about 6 min of eyes-closed rest and a laparoscopic box-trainer task with a 5-min limit. SNIRF files were converted to BIDS without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "fatigue"
+    },
+    {
+      "term": "resident physicians"
+    },
+    {
+      "term": "laparoscopic training"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "prefrontal cortex"
+    }
+  ],
+  "source_hash": "6346be9441625eee42541630289c9ee555bbbd33cfc79d4ec2702b2bc8303221"
+}
