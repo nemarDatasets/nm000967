@@ -2,6 +2,8 @@
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
+Original data release: Torres-Cuevas et al. (2026). Resident physician mental workload assessed with fNIRS. Zenodo. https://doi.org/10.5281/zenodo.15186569
+
 ## Original description (repository metadata, shortened)
 
 Functional near-infrared spectroscopy (fNIRS) files acquired at the beginning (0h), in the middle (12h) and at the end of the resident physicians shift. Two different paradigms were carried out at each time point: resting-state and laparoscopic training. 22 long channels and 2 short-separation [...]

@@ -1,3 +1,8 @@
+1.0.4
+  - Name changed to "fNIRS of workload during rest and laparoscopic training over a shift in resident physicians (Torres-Cuevas et al. 2026)" (was "fNIRS of mental workload in resident physicians (Torres-Cuevas et al. 2026)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Citation line with the publication year added to README (for the EEGDash year field)
+
 1.0.3
   - Clarified the source-file and cleaned-archive descriptions in README and sourcedata/README.
 
