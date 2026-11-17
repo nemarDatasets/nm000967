@@ -1,3 +1,6 @@
+1.0.5
+  - Corrected the README note on the subject-code map, which is included as sourcedata/subject_map.tsv; signal data were not changed
+
 1.0.4
   - Name changed to "fNIRS of workload during rest and laparoscopic training over a shift in resident physicians (Torres-Cuevas et al. 2026)" (was "fNIRS of mental workload in resident physicians (Torres-Cuevas et al. 2026)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
