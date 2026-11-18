@@ -1,3 +1,7 @@
+1.0.6
+  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+
 1.0.5
   - Corrected the README note on the subject-code map, which is included as sourcedata/subject_map.tsv; signal data were not changed
 
