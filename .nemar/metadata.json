@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of workload during rest and laparoscopic training over a shift in resident physicians (Torres-Cuevas et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from the prefrontal cortex of resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift. At each time point, participants completed an eyes-closed resting-state recording and a laparoscopic training task (Origami Box Folding Exercise). The dataset is a BIDS-NIRS conversion of the public Zenodo release and is intended for studying mental workload and fatigue.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded with an Artinis Brite MKII system (Oxysoft software) at 25 Hz and wavelengths of 757 and 843 nm. The prefrontal probe has 10 sources and 8 detectors, giving 22 long channels and 2 short-separation channels. Tasks were eyes-closed rest (about 6 min) and the Origami Box Folding Exercise in a laparoscopic box trainer (5-min limit). Data are stored as SNIRF files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity in resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift. At each time point two paradigms were recorded: eyes-closed resting state and a laparoscopic training task (Origami Box Folding Exercise). The dataset supports study of mental workload and fatigue, and is a BIDS-NIRS conversion of a public Zenodo release.",
+  "methods_description": "Raw continuous-wave fNIRS was acquired with an Artinis Brite MKII system (Oxysoft software) at 25 Hz and wavelengths of 757 and 843 nm. The prefrontal montage had 10 sources and 8 detectors, giving 22 long channels and 2 short-separation channels. Each session included a resting-state recording of about 6 minutes and a laparoscopic box-trainer task with a 5-minute limit.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,10 +47,10 @@
       "term": "fatigue"
     },
     {
-      "term": "resident physicians"
+      "term": "laparoscopic training"
     },
     {
-      "term": "laparoscopic training"
+      "term": "resident physicians"
     },
     {
       "term": "resting state"
@@ -101,5 +101,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "b01871a6043cc6b673a548e8ca7a358221a74289ae876d8e1d6aa4b8d3d0818f"
+  "source_hash": "56df5b3abf4fb9048715ec3807c3db43b3b4669cfe68573a723f61de5a65fedc"
 }
