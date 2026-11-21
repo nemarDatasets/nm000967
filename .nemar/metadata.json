@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of workload during rest and laparoscopic training over a shift in resident physicians (Torres-Cuevas et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of the prefrontal cortex from resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift. At each time point participants completed an eyes-closed resting-state recording and a laparoscopic training task (Origami Box Folding Exercise in a box trainer). The dataset supports the study of mental workload and fatigue, and includes 22 long and 2 short-separation channels at 757 and 843 nm. This is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded at 25 Hz with an Artinis Brite MKII system (Oxysoft software) using 10 sources and 8 detectors over the prefrontal cortex, giving 24 source-detector pairs at 757 and 843 nm. Tasks were eyes-closed rest (about 6 min) and the Origami Box Folding Exercise in a laparoscopic box trainer (5-min limit), repeated at 0, 12 and 24 h of a duty shift.",
+  "title": "Resident physician mental workload assessed with fNIRS",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from general surgery resident physicians, acquired to assess mental workload and fatigue over a single continuous duty shift. Each resident was recorded at 0, 12 and 24 h under two paradigms: eyes-closed resting state and a laparoscopic box-trainer task (Origami Box Folding Exercise). Prefrontal raw continuous-wave intensity was recorded at 757 and 843 nm with 22 long and 2 short-separation channels, and the data are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Prefrontal cortical hemodynamic signals were recorded with an Artinis Brite MKII system (Oxysoft software) at 25 Hz using 10 dual-wavelength sources and 8 detectors (757 and 843 nm), giving 22 long and 2 short-separation channels. Recordings were made at 0, 12 and 24 h of a duty shift during an eyes-closed resting state (about 6 min) and a laparoscopic Origami Box Folding Exercise (5-min limit).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,16 +44,18 @@
       "term": "mental workload"
     },
     {
-      "term": "fatigue"
+      "term": "Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005221"
+    },
+    {
+      "term": "resident physicians"
     },
     {
       "term": "laparoscopic training"
     },
     {
       "term": "resting state"
-    },
-    {
-      "term": "resident physicians"
     },
     {
       "term": "prefrontal cortex"
@@ -99,7 +101,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "13dd260e4ab3f93d035ffcca3f075395b68d67ece3ce3ad60bddfeb3bcff728a"
+  "source_hash": "63bdf78fd9ad896d5817bb3fd4b92b2e8b33af39d96ab3aa1fc9d43ded9300c0"
 }
