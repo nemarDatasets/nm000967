@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of workload during rest and laparoscopic training over a shift in resident physicians (Torres-Cuevas et al. 2026)",
+  "Name": "Resident physician mental workload assessed with fNIRS",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -28,5 +28,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.8"
+  "Version": "1.0.8",
+  "EthicsApprovals": [
+    "Institutional Review Board of the Hospital Central \"Dr. Ignacio Morones Prieto\" (CONBIOETICA-24-CEI-001-20160427)"
+  ]
 }
