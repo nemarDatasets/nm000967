@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from general surgery resident physicians, acquired to assess mental workload and fatigue over a single continuous duty shift. Each resident was recorded at 0, 12 and 24 h under two paradigms: eyes-closed resting state and a laparoscopic box-trainer task (Origami Box Folding Exercise). Prefrontal raw continuous-wave intensity was recorded at 757 and 843 nm with 22 long and 2 short-separation channels, and the data are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Prefrontal cortical hemodynamic signals were recorded with an Artinis Brite MKII system (Oxysoft software) at 25 Hz using 10 dual-wavelength sources and 8 detectors (757 and 843 nm), giving 22 long and 2 short-separation channels. Recordings were made at 0, 12 and 24 h of a duty shift during an eyes-closed resting state (about 6 min) and a laparoscopic Origami Box Folding Exercise (5-min limit).",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of resident physicians collected at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift to assess mental workload and fatigue. At each time point, participants completed an eyes-closed resting-state recording and a laparoscopic training task (Origami Box Folding Exercise). The release contains raw continuous-wave recordings from 22 participants, converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Prefrontal cortical hemodynamic signals were acquired with an Artinis Brite MKII system (Oxysoft software) at 25 Hz, using wavelengths of 757 and 843 nm. The montage had 22 long channels and 2 short-separation channels. Each session included about 6 minutes of eyes-closed rest and a laparoscopic box-trainer task with a 5-minute limit. Raw light intensity was preserved without filtering or resampling during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,9 +44,7 @@
       "term": "mental workload"
     },
     {
-      "term": "Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005221"
+      "term": "fatigue"
     },
     {
       "term": "resident physicians"
@@ -95,7 +93,6 @@
     ".csv",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -104,5 +101,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "63bdf78fd9ad896d5817bb3fd4b92b2e8b33af39d96ab3aa1fc9d43ded9300c0"
+  "source_hash": "79677169b9452766f8d4f91b7231a09502bda73a1c38f946f71006b06882fc3d"
 }
