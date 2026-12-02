@@ -23,12 +23,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.15186569",
+      "DOI": "10.5281/zenodo.15186569",
       "URL": "https://doi.org/10.5281/zenodo.15186569"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.8",
+  "HowToAcknowledge": "Please cite Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edgar. \"Resident physician mental workload assessed with fNIRS\". https://doi.org/10.5281/zenodo.15186569, and this NEMAR deposit.",
+  "Version": "1.0.9",
   "EthicsApprovals": [
     "Institutional Review Board of the Hospital Central \"Dr. Ignacio Morones Prieto\" (CONBIOETICA-24-CEI-001-20160427)"
   ]
