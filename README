@@ -25,9 +25,9 @@ Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edga
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching upstream Zenodo record doi:10.5281/zenodo.15186569).
 - Ethics approvals recorded in dataset_description.json: Institutional Review Board of the Hospital Central "Dr. Ignacio Morones Prieto" (CONBIOETICA-24-CEI-001-20160427).
 
 
@@ -50,7 +50,7 @@ Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edga
 ## Participants
 
 - participants.tsv lists the 22 converted subjects. Columns age, sex, handedness, PSCscore01, GSRscore01, PSCscore02, GSRscore02, PSCscore03, GSRscore03 come from the source participants.tsv or the recording file headers (22 subjects).
-- The release README describes recordings from 30 subjects in a study of mental workload and fatigue in resident physicians; the README of the authors' code repository (github.com/guevaracodina/laptrain) states: 'Thirty General Surgery residents performed a standardized laparoscopic training task (Origami Box Folding Exercise) and an eyes-closed resting-state recording at 0, 12 and 24 h of a single continuous duty cycle'.
+- This NEMAR BIDS dataset includes the 22 converted General Surgery resident physicians with usable fNIRS recordings (subset of the broader cohort described in the upstream release README and github.com/guevaracodina/laptrain, who performed a standardized laparoscopic training task, Origami Box Folding Exercise, and eyes-closed resting-state recordings at 0, 12, and 24 h of a continuous duty cycle).
 - The release README lists participant ID, sex, age, handedness and two scores of the Origami Box Folding Exercise: the Procedure-Specific Checklist (PSC, 0-19) and the Global Rating Scale (GRS, 0-25). participants.tsv keeps these source columns for the subjects of this copy; the GRS columns are named GSRscore01-03 in the source (01-03 = time points 0 h, 12 h, 24 h).
 - In the source participants table, GSRscore01, GSRscore02 and GSRscore03 hold the same value in every row (one score copied to the three time points), so these columns show no change across the shift.
 

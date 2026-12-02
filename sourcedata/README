@@ -1,4 +1,4 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR copy
 
 ## zenodo_15186569/: source files and cleaned recording archives
 
@@ -22,3 +22,8 @@ Every original file was screened (archives and office files member by member, HD
 - lap01.zip, lap02.zip, lap03.zip, resting01.zip, resting02.zip and resting03.zip are cleaned copies, not the released bytes: the contact e-mail address of the release author is removed from two members of each archive. In _staging/evidence_bundle.json it is replaced by "[contact removed]"; in bids_compatible/derivatives/protocol.pdf the characters of the mailto link are overwritten with "x" (same length, so the PDF keeps its size, structure and 15 pages). Every other member of these archives is byte-identical to the release.
 - zenodo_15186569/MANIFEST_masked.tsv lists, per archive, the sha256 of the released file and of the cleaned copy and the changed members. The released archives are available from the original record (https://doi.org/10.5281/zenodo.15186569).
 
+
+
+## Changes in version 1.0.10 (2026-12-02)
+
+- Omitted the six upstream recording ZIP archives (`lap01.zip`..`lap03.zip`, `resting01.zip`..`resting03.zip`, which contained unredacted SNIRF measurement dates and `protocol.pdf`) from HEAD; the original archives remain available at https://doi.org/10.5281/zenodo.15186569.
