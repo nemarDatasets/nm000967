@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from General Surgery resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift. At each time point two paradigms were recorded: eyes-closed resting state and a laparoscopic box-trainer task (Origami Box Folding Exercise). The recordings were made with an Artinis Brite MKII system and converted to BIDS-NIRS (SNIRF). They are intended for studying mental workload and fatigue in clinical training.",
-  "methods_description": "Continuous-wave fNIRS was acquired with an Artinis Brite MKII system (Oxysoft software) over the prefrontal cortex at 25 Hz and at wavelengths of 757 and 843 nm. The montage had 22 long channels and 2 short-separation channels. Each resident was recorded at 0, 12 and 24 h of a duty shift during eyes-closed rest (about 6 min) and the Origami Box Folding Exercise in a laparoscopic box trainer (5-min limit). The raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 22 General Surgery resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift. At each time point, participants completed an eyes-closed resting-state task and a laparoscopic training task (Origami Box Folding Exercise in a box trainer). Data were recorded with a prefrontal Artinis Brite MKII montage (22 long channels plus short-separation channels, 757 and 843 nm, 25 Hz) to assess mental workload, and are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was acquired with an Artinis Brite MKII system (Oxysoft software) at 757 and 843 nm and 25 Hz over the prefrontal cortex. Each resident was recorded at 0, 12 and 24 h of a duty shift during eyes-closed rest (about 6 min) and a laparoscopic Origami Box Folding Exercise (5-min limit). Files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,10 +53,12 @@
       "term": "resting state"
     },
     {
-      "term": "fatigue"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,7 +92,6 @@
     "741 MB (61 files)"
   ],
   "formats": [
-    ".csv",
     ".json",
     ".md",
     ".py",
@@ -100,5 +101,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e42b0a7cead39618aeacd8fdda86d55c514c0167b242169b1fd51cd5a91f3f1b"
+  "source_hash": "088ded518fa4dbee180865767e839cef04451e53cf8a989ab9c3c6ff856033e6"
 }
