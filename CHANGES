@@ -1,4 +1,5 @@
 1.0.10 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Omit redundant sourcedata/zenodo_15186569/*.zip archives from HEAD (removing active protocol.pdf and 228 snirf-measurement-date findings from HEAD); retain Zenodo DOI 10.5281/zenodo.15186569.
   - Align README Participants section with the 22 converted subjects, remove false no-licence boilerplate (CC-BY-4.0), and remove private-copy wording from sourcedata/README.
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
