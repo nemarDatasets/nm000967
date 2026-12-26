@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "Raw fNIRS recordings from 22 resident physicians collected across a 24-hour shift, totaling about 5.2 hours in 50 recordings. Participants performed a laparoscopic trainer task (Origami Box Folding Exercise) and eyes-closed rest at 0, 12 and 24 hours into the shift, to assess mental workload. Data are formatted as BIDS-NIRS with prefrontal continuous-wave intensity signals and events derived from SNIRF markers.",
-  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis Brite MKII at 25 Hz, using 10 sources and 8 detectors forming 24 source-detector pairs (48 channels) at 757 and 843 nm. Recordings were made at three sessions (0, 12, 24 h into a shift) during a laparoscopic Origami Box Folding task and eyes-closed rest. Samples were converted to BIDS-NIRS without filtering or resampling, and recordings with duplicated signal arrays were excluded.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 22 resident physicians collected at three time points (0, 12 and 24 hours) during a 24-hour shift, totaling about 5.2 hours. Recordings cover a laparoscopic trainer task (Origami Box Folding Exercise) and eyes-closed rest, acquired over the prefrontal cortex with a continuous-wave system. The BIDS-NIRS subset retains 50 recordings with unique signal arrays, along with participant data and task scores, to support research on mental workload and fatigue.",
+  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis Brite MKII at 25 Hz, using 10 sources and 8 detectors forming 24 source-detector pairs at 757 and 843 nm (48 channels). Participants performed a laparoscopic Origami Box Folding Exercise and eyes-closed rest at 0, 12 and 24 hours into a shift. Events were derived from SNIRF markers, and samples were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,13 +47,13 @@
       "term": "resident physicians"
     },
     {
-      "term": "laparoscopic training"
+      "term": "laparoscopic surgery"
+    },
+    {
+      "term": "fatigue"
     },
     {
       "term": "prefrontal cortex"
-    },
-    {
-      "term": "shift work"
     }
   ],
   "related_identifiers": [
@@ -97,5 +97,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "79e4047b584474dfb8653e328c8d9da24faa9971bc6cc66f013ee535e6633d46"
+  "source_hash": "0b9534289d909c32cc9c0070ca910341116ffe8b0bda318ca5c61c3ce9f7a927"
 }
