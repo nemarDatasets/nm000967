@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 22 resident physicians collected at three time points (0, 12 and 24 hours) during a 24-hour shift, totaling about 5.2 hours. Recordings cover a laparoscopic trainer task (Origami Box Folding Exercise) and eyes-closed rest, acquired over the prefrontal cortex with a continuous-wave system. The BIDS-NIRS subset retains 50 recordings with unique signal arrays, along with participant data and task scores, to support research on mental workload and fatigue.",
-  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis Brite MKII at 25 Hz, using 10 sources and 8 detectors forming 24 source-detector pairs at 757 and 843 nm (48 channels). Participants performed a laparoscopic Origami Box Folding Exercise and eyes-closed rest at 0, 12 and 24 hours into a shift. Events were derived from SNIRF markers, and samples were converted to BIDS without filtering or resampling.",
+  "description": "This BIDS-NIRS dataset contains 50 raw prefrontal continuous-wave fNIRS recordings from 22 resident physicians during a 24-hour shift, totaling about 5.19 hours. Recordings were made at three time points (0, 12 and 24 hours into the shift) during a laparoscopic trainer origami box folding task and eyes-closed rest. It is intended for studying mental workload and fatigue in medical residents. Recordings with duplicated signal arrays were excluded.",
+  "methods_description": "Prefrontal continuous-wave light intensity was recorded at 25 Hz with an Artinis Brite MKII system. The system had 10 sources and 8 detectors forming 24 source-detector pairs at 757 and 843 nm (48 channels). Participants performed the Origami Box Folding Exercise in a laparoscopic trainer and an eyes-closed resting task at three time points in a 24-hour shift. Events were derived from SNIRF markers, and the data were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,13 +47,19 @@
       "term": "resident physicians"
     },
     {
-      "term": "laparoscopic surgery"
+      "term": "laparoscopic simulation"
     },
     {
       "term": "fatigue"
     },
     {
       "term": "prefrontal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -97,5 +103,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0b9534289d909c32cc9c0070ca910341116ffe8b0bda318ca5c61c3ce9f7a927"
+  "source_hash": "726a41dbeeaccce8010767efd08da40da933a30dee7491c6183947038be15e57"
 }
