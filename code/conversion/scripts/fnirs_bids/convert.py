@@ -1,6 +1,6 @@
 """Convert one census fNIRS dataset to BIDS-NIRS (BIDS 1.10).
 
-Usage (inside a Voyager Job):
+Usage (inside a batch job):
   python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 

@@ -1,38 +1,41 @@
+1.0.13	2026-12-26
+  - Added the Zenodo record URL and participant session count. Removed internal notes from NIRS sidecars and changed the converter to rebuild its inventory from the release.
+
 1.0.12	2026-12-26
-	- Reconciled the title and source history with dataset_description.json. Documented the subset, ethics citation and session counts in README.md. Added event definitions, revised participant descriptions and refreshed NeuralReport.
+  - Reconciled the title and source history with dataset_description.json. Documented the subset, ethics citation and session counts in README.md. Added event definitions, revised participant descriptions and refreshed NeuralReport.
 
 1.0.11	2026-12-26
-	- Identified the converted Zenodo release as 1.0.0 (10.5281/zenodo.19442640) and cited approval from the subsequent record. Set SNIRF date and time fields to unknown, sanitized conversion scripts and added NeuralReport.
+  - Identified the converted Zenodo release as 1.0.0 (10.5281/zenodo.19442640) and cited approval from the subsequent record. Set SNIRF date and time fields to unknown, sanitized conversion scripts and added NeuralReport.
 
 1.0.10	2026-12-02
-	- Omitted the recording archives and clarified participant coverage and licensing. On 2026-12-25 the remaining source directory, including the redundant label table, was removed without changing recordings or events.
+  - Omitted the recording archives and clarified participant coverage and licensing. On 2026-12-25 the remaining source directory, including the redundant label table, was removed without changing recordings or events.
 
 1.0.9	2026-12-02
-	- Updated the DOI format, citation, licence and ethics documentation and removed three QC images.
+  - Updated the DOI format, citation, licence and ethics documentation and removed three QC images.
 
 1.0.8	2026-11-18
-	- Clarified redistribution terms in the source licence note. On 2026-11-20 the dataset title was restored to “Resident physician mental workload assessed with fNIRS” and the review board was identified.
+  - Clarified redistribution terms in the source licence note. On 2026-11-20 the dataset title was restored to “Resident physician mental workload assessed with fNIRS” and the review board was identified.
 
 1.0.7	2026-11-18
-	- Added the CC-BY-4.0 licence text and recorded the release number in dataset_description.json.
+  - Added the CC-BY-4.0 licence text and recorded the release number in dataset_description.json.
 
 1.0.6	2026-11-18
-	- Updated the README and conversion description to reflect source redistribution rights.
+  - Updated the README and conversion description to reflect source redistribution rights.
 
 1.0.5	2026-11-17
-	- Clarified the location of the label table included at that time.
+  - Clarified the location of the label table included at that time.
 
 1.0.4	2026-11-14
-	- Adopted a descriptive working title, updated the conversion code link and added a citation year.
+  - Adopted a descriptive working title, updated the conversion code link and added a citation year.
 
 1.0.3	2026-11-12
-	- Clarified the descriptions of the original and cleaned archives.
+  - Clarified the descriptions of the original and cleaned archives.
 
 1.0.2	2026-11-12
-	- Added six cleaned recording archives and checksums, documented the distance limitation and updated processing and quality checks.
+  - Added six cleaned recording archives and checksums, documented the distance limitation and updated processing and quality checks.
 
 1.0.1	2026-11-11
-	- Added source documentation, manifests, conversion scripts, processing code and quality reports.
+  - Added source documentation, manifests, conversion scripts, processing code and quality reports.
 
 1.0.0	2026-11-09
-	- Created the initial BIDS-NIRS subset of 50 recordings from 22 participants.
+  - Created the initial BIDS-NIRS subset of 50 recordings from 22 participants.

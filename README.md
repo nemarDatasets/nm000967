@@ -4,7 +4,7 @@ This BIDS-NIRS subset contains 50 raw fNIRS recordings from 22 resident physicia
 
 ## Source
 
-Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, and Guevara, Edgar (2026). *Resident physician mental workload assessed with fNIRS*. Zenodo, version 1.0.0. DOI 10.5281/zenodo.19442640. https://doi.org/10.5281/zenodo.19442640
+Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, and Guevara, Edgar (2026). *Resident physician mental workload assessed with fNIRS*. Zenodo, version 1.0.0. DOI 10.5281/zenodo.19442640. https://zenodo.org/records/19442640
 
 Please cite the original dataset and this conversion. The data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See LICENSE for the terms.
 
@@ -16,7 +16,7 @@ The conversion omits all 90 videos, archive copies, protocol documents, source s
 
 ## Sessions and tasks
 
-Each session represents elapsed time in the same shift. The table gives recording counts. The lap task is the Origami Box Folding Exercise in a laparoscopic trainer. The resting task is eyes-closed rest.
+The 27 participant sessions span three time points. Each session represents elapsed time in the same shift. The table gives recording counts. The lap task is the Origami Box Folding Exercise in a laparoscopic trainer. The resting task is eyes-closed rest.
 
 | Session | Hours into shift | task-lap | task-resting |
 | --- | ---: | ---: | ---: |
@@ -42,4 +42,4 @@ The authors added the following statement to [Zenodo version 2.0.0](https://doi.
 
 ## Conversion and quality checks
 
-The converter and its inputs are in code/conversion/. The initial review in code/review/ describes the full 180-file candidate before duplicate exclusion. The conversion report covers the retained subset. The optional analysis scripts in code/processing/ are separate from the raw recordings. See derivatives/neuralreport/report.html for signal quality.
+The converter in code/conversion/ builds its file inventory from a local copy of the original release. The initial review in code/review/ describes the full 180-file candidate before duplicate exclusion. The conversion report covers the retained subset. The optional analysis scripts in code/processing/ are separate from the raw recordings. See derivatives/neuralreport/report.html for signal quality.

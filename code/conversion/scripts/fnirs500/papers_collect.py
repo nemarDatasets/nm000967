@@ -1,4 +1,4 @@
-"""fNIRS dataset -> paper linking, collection routes (Voyager Job; stdlib only; polite per-host pacing via common.http).
+"""fNIRS dataset -> paper linking, collection routes (batch job; stdlib only; polite per-host pacing via common.http).
 
     python3 papers_collect.py repo      -> R5/papers/r1_repo.jsonl      (route 1: repository metadata + files on disk)
     python3 papers_collect.py reverse   -> R5/papers/r2_reverse.jsonl   (route 2: Europe PMC full text / Crossref
@@ -6,7 +6,7 @@
     python3 papers_collect.py title     -> R5/papers/r3_title.jsonl     (route 3: Crossref + Europe PMC title/author/year)
 
 One JSON line per (cid, reference): {cid, route, kind (doi/pmcid/pmid/url), value, relation, source, evidence}.
-Each route also writes <route>.done with request statistics. HTTP cache: /work/cache, saved as R5/papers/cache/<job>.tar.
+Each route also writes <route>.done with request statistics. HTTP cache: cache, saved as R5/papers/cache/<job>.tar.
 OpenAlex is NOT called here (shared no-key budget is $0.10/day per IP); candidate DOIs are resolved in papers_link.py
 with free singleton gets.
 """
