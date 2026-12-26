@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from General Surgery resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift to assess mental workload. At each time point, participants completed an eyes-closed resting-state recording and a laparoscopic training task (Origami Box Folding Exercise). The prefrontal cortex was covered with 22 long and 2 short-separation channels. This copy is a BIDS-NIRS (SNIRF) conversion of 50 recordings from 22 participants.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system at 25 Hz using wavelengths of 757 and 843 nm. The probe had 22 long channels and 2 short-separation channels over the prefrontal cortex. Residents were recorded at 0, 12 and 24 h of a duty shift during eyes-closed rest (about 6 min) and a laparoscopic box-trainer Origami Box Folding Exercise (5-min limit). The BIDS conversion left the signals unchanged.",
+  "description": "Raw fNIRS recordings from 22 resident physicians collected across a 24-hour shift, totaling about 5.2 hours in 50 recordings. Participants performed a laparoscopic trainer task (Origami Box Folding Exercise) and eyes-closed rest at 0, 12 and 24 hours into the shift, to assess mental workload. Data are formatted as BIDS-NIRS with prefrontal continuous-wave intensity signals and events derived from SNIRF markers.",
+  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis Brite MKII at 25 Hz, using 10 sources and 8 detectors forming 24 source-detector pairs (48 channels) at 757 and 843 nm. Recordings were made at three sessions (0, 12, 24 h into a shift) during a laparoscopic Origami Box Folding task and eyes-closed rest. Samples were converted to BIDS-NIRS without filtering or resampling, and recordings with duplicated signal arrays were excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,23 +50,13 @@
       "term": "laparoscopic training"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "resting state"
-    },
-    {
-      "term": "sleep deprivation / duty shift fatigue"
+      "term": "shift work"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.15186569",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "10.5281/zenodo.19442640",
       "identifier_type": "DOI",
@@ -94,7 +84,7 @@
     "nirs"
   ],
   "sizes": [
-    "741 MB (57 files)"
+    "1.02 GB (107 files)"
   ],
   "formats": [
     ".html",
@@ -107,5 +97,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e7d204c1b8a4071b49cbd8a08a79063f3b20ec1ae63625b4e25c4c125d3b91e3"
+  "source_hash": "79e4047b584474dfb8653e328c8d9da24faa9971bc6cc66f013ee535e6633d46"
 }
