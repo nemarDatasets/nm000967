@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 22 General Surgery resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift. At each time point, participants completed an eyes-closed resting-state task and a laparoscopic training task (Origami Box Folding Exercise in a box trainer). Data were recorded with a prefrontal Artinis Brite MKII montage (22 long channels plus short-separation channels, 757 and 843 nm, 25 Hz) to assess mental workload, and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was acquired with an Artinis Brite MKII system (Oxysoft software) at 757 and 843 nm and 25 Hz over the prefrontal cortex. Each resident was recorded at 0, 12 and 24 h of a duty shift during eyes-closed rest (about 6 min) and a laparoscopic Origami Box Folding Exercise (5-min limit). Files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from General Surgery resident physicians, acquired at the start (0 h), middle (12 h) and end (24 h) of a continuous duty shift to assess mental workload. At each time point, participants completed an eyes-closed resting-state recording and a laparoscopic training task (Origami Box Folding Exercise). The prefrontal cortex was covered with 22 long and 2 short-separation channels. This copy is a BIDS-NIRS (SNIRF) conversion of 50 recordings from 22 participants.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an Artinis Brite MKII system at 25 Hz using wavelengths of 757 and 843 nm. The probe had 22 long channels and 2 short-separation channels over the prefrontal cortex. Residents were recorded at 0, 12 and 24 h of a duty shift during eyes-closed rest (about 6 min) and a laparoscopic box-trainer Origami Box Folding Exercise (5-min limit). The BIDS conversion left the signals unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,15 +50,15 @@
       "term": "laparoscopic training"
     },
     {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
       "term": "resting state"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "sleep deprivation / duty shift fatigue"
     }
   ],
   "related_identifiers": [
@@ -81,6 +81,11 @@
       "identifier": "https://nemar.org/dataset/nm000967",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.24124674",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -89,9 +94,10 @@
     "nirs"
   ],
   "sizes": [
-    "741 MB (61 files)"
+    "741 MB (57 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -101,5 +107,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "088ded518fa4dbee180865767e839cef04451e53cf8a989ab9c3c6ff856033e6"
+  "source_hash": "e7d204c1b8a4071b49cbd8a08a79063f3b20ec1ae63625b4e25c4c125d3b91e3"
 }
