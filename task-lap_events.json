@@ -8,7 +8,18 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Marker in the SNIRF stimulus group. Labels follow the source timing table.",
+    "Levels": {
+      "L": "Start of video recording",
+      "A": "First fold",
+      "B": "Second fold",
+      "C": "Create first house shape",
+      "D": "Create second house shape",
+      "E": "Two house shape, same color perspective",
+      "F": "One lateral side folded",
+      "G": "Two lateral sides folded",
+      "H": "Three lateral sides folded"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

@@ -1,9 +1,9 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label; the number is the participant number used in the public release"
+    "Description": "BIDS participant label shared across sessions and tasks."
   },
   "age": {
-    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Description": "Age reported in the source participant table.",
     "Units": "year"
   },
   "sex": {
@@ -24,18 +24,18 @@
     "Description": "Procedure-Specific Checklist (PSC) score of the Origami Box Folding Exercise at time point 01 (0 h, start of the shift), as given in the source participants.tsv; the release README states the range 0-19"
   },
   "GSRscore01": {
-    "Description": "Column GSRscore01 as given in the source participants.tsv (time point 01, 0 h); the release README describes the second task score as the Global Rating Scale (GRS, range 0-25). In the source the three GSRscore columns hold the same value in every row (one score copied to the three time points)"
+    "Description": "Column GSRscore01 as given in the source participants.tsv (time point 01, 0 h); the release README describes the second task score as the Global Rating Scale (GRS, range 0-25). In the source the three GSRscore columns hold the same value in every row."
   },
   "PSCscore02": {
     "Description": "Procedure-Specific Checklist (PSC) score of the Origami Box Folding Exercise at time point 02 (12 h), as given in the source participants.tsv; the release README states the range 0-19"
   },
   "GSRscore02": {
-    "Description": "Column GSRscore02 as given in the source participants.tsv (time point 02, 12 h); the release README describes the second task score as the Global Rating Scale (GRS, range 0-25). In the source the three GSRscore columns hold the same value in every row (one score copied to the three time points)"
+    "Description": "Column GSRscore02 as given in the source participants.tsv (time point 02, 12 h); the release README describes the second task score as the Global Rating Scale (GRS, range 0-25). In the source the three GSRscore columns hold the same value in every row."
   },
   "PSCscore03": {
     "Description": "Procedure-Specific Checklist (PSC) score of the Origami Box Folding Exercise at time point 03 (24 h, end of the shift), as given in the source participants.tsv; the release README states the range 0-19"
   },
   "GSRscore03": {
-    "Description": "Column GSRscore03 as given in the source participants.tsv (time point 03, 24 h); the release README describes the second task score as the Global Rating Scale (GRS, range 0-25). In the source the three GSRscore columns hold the same value in every row (one score copied to the three time points)"
+    "Description": "Column GSRscore03 as given in the source participants.tsv (time point 03, 24 h); the release README describes the second task score as the Global Rating Scale (GRS, range 0-25). In the source the three GSRscore columns hold the same value in every row."
   }
 }

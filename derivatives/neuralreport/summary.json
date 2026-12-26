@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T11:28:34+00:00",
+  "generated_at": "2026-12-26T13:29:19+00:00",
   "dataset_id": "nm000967",
   "dataset_title": "Resident physician mental workload assessed with fNIRS",
   "modality": "fnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T112532Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T132900Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "6de7c354774845fe",
+      "cache_root": "3b6c93bd40b1d40e",
       "complete": true
     },
-    "generated_at": "2026-12-26T11:25:32+00:00",
-    "invocation_id": "32fc7de190984305a9bc9994b2b5de83",
+    "generated_at": "2026-12-26T13:29:00+00:00",
+    "invocation_id": "a9a0aec03a4746ccab1c0e2182853e8f",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003909468650817871,
-        "overview": 0.001149207353591919,
-        "data_volume": 0.0026025325059890747,
-        "study_overview": 19.317422792315483,
-        "sensor3d": 0.0007447302341461182,
-        "events": 0.025073304772377014,
-        "evoked": 8.702278137207031e-06,
-        "decoding": 3.829598426818848e-06,
-        "drop_grid": 5.796551704406738e-06,
-        "encoding": 5.900859832763672e-06,
-        "connectivity": 5.453824996948242e-06,
-        "config": 0.49087129533290863,
-        "runtime": 0.0003457367420196533
+        "verdict": 0.0005015730857849121,
+        "overview": 0.004167318344116211,
+        "data_volume": 0.003940299153327942,
+        "study_overview": 0.9774667173624039,
+        "sensor3d": 0.0010271072387695312,
+        "events": 0.039270997047424316,
+        "evoked": 1.1712312698364258e-05,
+        "decoding": 7.4356794357299805e-06,
+        "drop_grid": 8.612871170043945e-06,
+        "encoding": 8.285045623779297e-06,
+        "connectivity": 8.299946784973145e-06,
+        "config": 0.021530956029891968,
+        "runtime": 0.0005201101303100586
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-26T11:25:32+00:00",
+      "recorded_at": "2026-12-26T13:29:00+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 32.295099169015884,
-      "accounted_s": 21.316752821207047,
-      "overhead_s": 10.978346347808838,
+      "total_s": 3.2288996279239655,
+      "accounted_s": 2.4796677976846695,
+      "overhead_s": 0.749231830239296,
       "phases": {
-        "events loading (Study.run)": 0.7788666635751724,
-        "events url map": 0.055506631731987,
-        "figures build": 0.0027627646923065186,
-        "verdict": 0.0008146017789840698,
-        "report + figures": 20.478802159428596
+        "events loading (Study.run)": 1.1726912558078766,
+        "events url map": 0.10142584145069122,
+        "figures build": 0.003527909517288208,
+        "verdict": 0.0007627606391906738,
+        "report + figures": 1.2012600302696228
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T112532Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T132900Z_validation.single.html"
   },
   "failures": []
 }
