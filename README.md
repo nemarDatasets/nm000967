@@ -43,3 +43,7 @@ The authors added the following statement to [Zenodo version 2.0.0](https://doi.
 ## Conversion and quality checks
 
 The converter in code/conversion/ builds its file inventory from a local copy of the original release. The initial review in code/review/ describes the full 180-file candidate before duplicate exclusion. The conversion report covers the retained subset. The optional analysis scripts in code/processing/ are separate from the raw recordings. See derivatives/neuralreport/report.html for signal quality.
+
+## Channel QC
+
+Marked 2 flat, partial-flat (>20% 1s windows), or ceiling-saturated (>=50% samples at min/max) channels as `status=bad` in `*_channels.tsv` with `status_description`.
