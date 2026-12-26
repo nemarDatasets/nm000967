@@ -20,10 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-fnirs500/0.1 (mailto:b.aristimunha@gmail.com)'
+UA = 'eegdash-fnirs500/0.1 (mailto:contact@example.org)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103')
+R5 = os.environ.get('R5', '/path/to/storage/fnirs500-20261103')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 

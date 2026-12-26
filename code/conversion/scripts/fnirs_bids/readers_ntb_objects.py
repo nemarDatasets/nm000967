@@ -41,7 +41,7 @@ import numpy as np
 from .model import CW_AMPLITUDE, PROCESSED, Channel, Recording, Stim
 
 MATIO_DIRS = [os.environ.get('FNIRS_MATIO_PATH', ''),
-              '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/goal300/convert/pylib/matio']
+              '/path/to/storage/fnirs-bids-20261104/goal300/convert/pylib/matio']
 _CACHE: dict = {}
 HB = {'hbo': 'HbO', 'hbr': 'HbR', 'hbt': 'HbT'}
 

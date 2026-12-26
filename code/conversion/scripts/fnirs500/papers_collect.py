@@ -36,7 +36,7 @@ def read_rows():  # noqa: F811
     lim = int(os.environ.get('LIMIT') or 0)
     return rows[:lim] if lim else rows
 JOB = os.environ.get('JOB_NAME', 'local')
-MAILTO = 'b.aristimunha@gmail.com'
+MAILTO = 'contact@example.org'
 
 
 def restore():

@@ -9,13 +9,13 @@
     "Guevara, Edgar"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.5281/zenodo.15186569",
     "https://doi.org/10.5281/zenodo.19442640",
+    "https://doi.org/10.5281/zenodo.24124674",
     "https://github.com/guevaracodina/laptrain"
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "5333f6fab6",
       "CodeURL": "https://github.com/nemarDatasets/nm000967/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -23,13 +23,14 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.15186569",
-      "URL": "https://doi.org/10.5281/zenodo.15186569"
+      "URL": "https://doi.org/10.5281/zenodo.19442640",
+      "DOI": "10.5281/zenodo.19442640",
+      "Version": "1.0.0"
     }
   ],
-  "HowToAcknowledge": "Please cite Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edgar. \"Resident physician mental workload assessed with fNIRS\". https://doi.org/10.5281/zenodo.15186569, and this NEMAR deposit.",
-  "Version": "1.0.10",
+  "HowToAcknowledge": "Please cite Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edgar. \"Resident physician mental workload assessed with fNIRS\". https://doi.org/10.5281/zenodo.19442640, and this NEMAR deposit.",
+  "Version": "1.0.11",
   "EthicsApprovals": [
-    "Institutional Review Board of the Hospital Central \"Dr. Ignacio Morones Prieto\" (CONBIOETICA-24-CEI-001-20160427)"
+    "Procedures were conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Hospital Central \"Dr. Ignacio Morones Prieto\" (CONBIOETICA-24-CEI-001-20160427)."
   ]
 }

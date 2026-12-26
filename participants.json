@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label; the number is the participant number used in the public release"
   },
   "age": {
     "Description": "Age as given in the source (participants.tsv, or the recording file header)",

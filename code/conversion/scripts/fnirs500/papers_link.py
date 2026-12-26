@@ -25,7 +25,7 @@ from collections import Counter, defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, '/work/py')
-sys.path.insert(0, os.path.join(os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'), 'papers', 'pylib'))  # vendored pypdf (pure python)
+sys.path.insert(0, os.path.join(os.environ.get('R5', '/path/to/storage/fnirs500-20261103'), 'papers', 'pylib'))  # vendored pypdf (pure python)
 from common import CACHE, STATS, WORK, http, jget, log  # noqa: E402
 from papers_lib import (CENSUS, P, R5, author_overlap, clean_doi, is_data_doi, is_preprint_doi, jl, read_rows,  # noqa: E402
                         reconstruct_abstract, split_creators, title_sim, write_csv, DATA_JOURNALS)
@@ -34,7 +34,7 @@ import papers_extract as PX  # noqa: E402
 JOB = os.environ.get('JOB_NAME', 'local')
 OUTC = os.environ.get('CENSUS_OUT', CENSUS)
 os.makedirs(OUTC, exist_ok=True)
-MAILTO = 'b.aristimunha@gmail.com'
+MAILTO = 'contact@example.org'
 FNIRS_RE = re.compile(r'fnirs|f-nirs|near[- ]infrared|\bnirs\b|optical topograph|diffuse optical|hemodynamic|haemodynamic|hyperscanning', re.I)
 
 STRONG_REL = re.compile(r'issupplementto|isdescribedby|isreferencedby|iscitedby|is-supplement|issupplementedby|article_doi|osf preprint|'

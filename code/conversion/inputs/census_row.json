@@ -94,7 +94,7 @@
  "size_gb": "25.35",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 12 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/15186569",
+ "local_path": "/path/to/storage/fnirs500-20261103/data/zenodo/15186569",
  "mirrors": "zenodo:19442640 (decide-loop duplicate); 10.5281/zenodo.19442640 (DataCite related); 10.5281/zenodo.15186570 (DataCite related)",
  "flags": "none",
  "notes": "measured 10.19 h vs paper 18.72 h (-46%) | measured 24 subjects vs paper 30",

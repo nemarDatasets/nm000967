@@ -5,10 +5,10 @@ read EDF headers (patient, recording, startdate) and BrainVision .vmrk 'New Segm
 only file, pattern name and count.  Usage: dep1024d_datescan.py <tree> [--files listfile]
 Prints DATESCAN hits=<n> files=<m> edf_bad=<k> and exits 0.
 Allowlist (exact literal only, no pattern widening): the campaign directory name 'ieeg-nemar-20261005' (our packaging text in
-nm000516/nm000470 provenance lines; not a recording or personal date) is blanked before matching (dep1024d restart, 24 Oct)."""
+earlier provenance lines; not a recording or personal date) is blanked before matching (dep1024d restart, 24 Oct)."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/harness")
+sys.path.insert(0, "/path/to/storage/ieeg-nemar-20261005/harness")
 from dep1024b_datescrub import PATS
 
 T = sys.argv[1].rstrip("/")

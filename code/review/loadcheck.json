@@ -226,7 +226,7 @@
   {
    "file": "sub-04/ses-02/nirs/sub-04_ses-02_task-lap_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-04_ses-02_task-lap.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-04_ses-02_task-lap.\n\nThe search strings were:\n/path/to/storage",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nhandedness: r\nPSCscore01: 5\nGSRscore01: 13\nPSCscore02: 4\nGSRscore02: 13\nPS"
    ],

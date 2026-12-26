@@ -13,6 +13,6 @@
  "size_gb": "25.35",
  "n_files": "12",
  "bids_compliant": "partial",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/15186569",
+ "local_path": "/path/to/storage/fnirs500-20261103/data/zenodo/15186569",
  "title": "Resident physician mental workload assessed with fNIRS"
 }

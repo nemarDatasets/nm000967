@@ -1,7 +1,7 @@
 {
  "cid": "zenodo:15186569",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/15186569",
+ "target_dir": "/path/to/storage/fnirs500-20261103/data/zenodo/15186569",
  "time": "2026-11-04T13:50:55Z",
  "recordings": [
   {

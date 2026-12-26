@@ -1,36 +1,38 @@
 # Resident physician mental workload assessed with fNIRS
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
-Original data release: Torres-Cuevas et al. (2026). Resident physician mental workload assessed with fNIRS. Zenodo. https://doi.org/10.5281/zenodo.15186569
+Original data release: Torres-Cuevas et al. (2026). Resident physician mental workload assessed with fNIRS. Zenodo. https://doi.org/10.5281/zenodo.19442640
 
 ## Original description (repository metadata, shortened)
 
-Functional near-infrared spectroscopy (fNIRS) files acquired at the beginning (0h), in the middle (12h) and at the end of the resident physicians shift. Two different paradigms were carried out at each time point: resting-state and laparoscopic training. 22 long channels and 2 short-separation [...]
+Functional near-infrared spectroscopy (fNIRS) files acquired at the beginning (0h), in the middle (12h) and at the end of the resident physicians shift. Two different paradigms were carried out at each time point: resting-state and laparoscopic training. 22 long channels and 2 short-separation channels of the fNIRS probe covered the prefrontal cortex. Videos of the laparoscopic training task accompany the fNIRS acquisitions.
 
 
 ## Citation and contact
 
-Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edgar. "Resident physician mental workload assessed with fNIRS". https://doi.org/10.5281/zenodo.15186569. This deposit is a signal-identical BIDS conversion of that release.
+Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edgar. "Resident physician mental workload assessed with fNIRS". https://doi.org/10.5281/zenodo.19442640. This deposit is a BIDS conversion of 50 of the 180 fNIRS recordings of that release, with unchanged signals.
 
 ## Source
 
-- Repository: zenodo (zenodo:15186569)
-- Dataset DOI: https://doi.org/10.5281/zenodo.15186569
-- Also cited: https://doi.org/10.5281/zenodo.19442640
-- Also cited: https://github.com/guevaracodina/laptrain
-- URL: https://doi.org/10.5281/zenodo.15186569
+- Repository: Zenodo, version 1.0.0 of the record (April 2026)
+- DOI of the converted version: 10.5281/zenodo.19442640
+- URL: https://doi.org/10.5281/zenodo.19442640
+- DOI covering all versions of the record: 10.5281/zenodo.15186569
+- Authors' code repository: https://github.com/guevaracodina/laptrain
 - Creators (repository metadata): Torres-Cuevas, Gerardo Enrique; Martínez-Jiménez, Mario Aurelio; Guevara, Edgar
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- A later version 2.0.0 of the record (https://doi.org/10.5281/zenodo.24124674) adds a reorganised archive, BIDS_compatible_rev01.zip. Its signals were compared with this copy: all 50 recordings are present there under the same participant number, time point and paradigm (sessions are named 00h, 12h and 24h there), and the 48 groups of repeated signals described under Known issues are also present there.
 
 
-## Licence and ethics status (2026-12-02)
+## Licence
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching upstream Zenodo record doi:10.5281/zenodo.15186569).
-- Ethics approvals recorded in dataset_description.json: Institutional Review Board of the Hospital Central "Dr. Ignacio Morones Prieto" (CONBIOETICA-24-CEI-001-20160427).
+- CC-BY-4.0, as stated by the Zenodo record 10.5281/zenodo.19442640.
+
+## Ethics
+
+The Zenodo record of this release (version 2.0.0, https://doi.org/10.5281/zenodo.24124674) states: "Procedures were conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Hospital Central "Dr. Ignacio Morones Prieto" (CONBIOETICA-24-CEI-001-20160427). All participants provided written informed consent. Participant identifiers are arbitrary and carry no link to clinical records."
 
 
 ## At a glance
@@ -42,7 +44,7 @@ Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edga
 - Recordings converted: 50 of 50 selected (snirf files chosen from the release by the dataset config's include/exclude rules); subjects: 22; total duration: 5.195 h.
 - fNIRS recording files found by the census, by format: {'snirf': 180}; the dataset config's include/exclude rules select {'snirf': 50} of them. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'mp4': 88, 'csv': 14, 'yaml': 12, 'pdf': 6, 'mov': 2, 'xlsx': 1}. They stay available from the source repository.
-- Release version: the converted files are those of version 1.0.0 of the Zenodo record (doi:10.5281/zenodo.19442640, April 2026; the md5 checksums of all 12 release files equal that version's); the dataset DOI above is the concept DOI of all versions. Sessions and tasks: ses-01, ses-02 and ses-03 are the release's three time points of one continuous duty shift, 0 h (start), 12 h (mid-shift) and 24 h (end) (release files lap01/resting01, lap02/resting02, lap03/resting03); task lap = the Origami Box Folding Exercise in a laparoscopic box trainer (5-min limit), task resting = eyes-closed rest (about 6 min), as described by the release README. Not converted: the 130 SNIRF files whose signal occurs more than once in the release (see Known issues); the 90 laparoscopic task videos (88 mp4, 2 mov; videos are never included in this copy); residents_lap_train_tasks_timing.csv (marker times of the laparoscopic sessions, mm:ss); optodes_MNI_coordinates.csv and its xlsx copy (MNI coordinates of the prefrontal probe); protocol.pdf; and the release's BIDS sidecars, which this conversion writes anew from the SNIRF files.
+- Release version: the converted files are those of version 1.0.0 of the Zenodo record (doi:10.5281/zenodo.19442640, April 2026; the md5 checksums of all 12 release files equal that version's); 10.5281/zenodo.15186569 is the DOI of all versions. Sessions and tasks: ses-01, ses-02 and ses-03 are the release's three time points of one continuous duty shift, 0 h (start), 12 h (mid-shift) and 24 h (end) (release files lap01/resting01, lap02/resting02, lap03/resting03); task lap = the Origami Box Folding Exercise in a laparoscopic box trainer (5-min limit), task resting = eyes-closed rest (about 6 min), as described by the release README. Not converted: the 130 SNIRF files whose signal occurs more than once in the release (see Known issues); the 90 laparoscopic task videos (88 mp4, 2 mov; videos are never included in this copy); residents_lap_train_tasks_timing.csv (marker times of the laparoscopic sessions, mm:ss); optodes_MNI_coordinates.csv and its xlsx copy (MNI coordinates of the prefrontal probe); protocol.pdf; and the release's BIDS sidecars, which this conversion writes anew from the SNIRF files.
 - Tasks (BIDS task labels): lap, resting.
 - Device (census): Artinis.
 - Wavelengths (census, nm): 757; 843.
@@ -58,11 +60,11 @@ Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edga
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The subject-code map (source code to BIDS label) is included as sourcedata/subject_map.tsv.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate and MeasurementTime set to "unknown", and tags outside a technical allow-list (units, manufacturer, model, software version) dropped.
+- Subject labels: the participant numbers of the public release, unchanged (sub-01 is participant 01 of the release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 50 of 50 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Source files included in this copy are described under sourcedata/; the released files remain available from the source repository.
+- The released files are not included in this copy; they are available from the Zenodo record.
 
 ## Data provenance
 
@@ -92,7 +94,6 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Optode positions
 
 - The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (a) MNI / template 3D.
 
 ## Events
 
@@ -103,14 +104,13 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Known gaps
 
-- no associated paper identified.
 - 8 of the 30 subjects of the release (sub-11, sub-12, sub-21, sub-26 to sub-30) have no recording whose signal occurs once and are not in this copy; the 130 duplicated files are not included.
 - The authors' code repository (github.com/guevaracodina/laptrain) describes a Neurophotonics data descriptor of this release; no published version was found (Crossref and OpenAlex searches, November 2026).
 
-## Source data, code and quality checks (version 1.0.2)
+## Code and quality checks
 
-- sourcedata/zenodo_15186569/: source files, including cleaned copies of six recording archives (see sourcedata/README for origin, changes, retrieval date, checksums, licence and exclusions).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/conversion/: the conversion code and its inputs. code/conversion/run.sh repeats the conversion from a local download of the release files.
+- code/review/: review, gate and load-check reports of the conversion.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
-- The 6 recording archives in sourcedata/zenodo_15186569/ (lap01-03.zip, resting01-03.zip) are cleaned copies with the author's contact e-mail removed (see sourcedata/README); the other included source files are unchanged. The directory also contains a generated manifest.
+- derivatives/neuralreport/: automatically generated signal-quality report of the 50 recordings.

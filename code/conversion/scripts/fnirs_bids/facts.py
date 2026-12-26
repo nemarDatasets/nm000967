@@ -101,7 +101,7 @@ def merge_file(cfg, pid, facts_dir=None):
     return cfg
 
 
-_LOCAL_PATH = re.compile(r'/voyager/\S+|/Users/\S+')
+_LOCAL_PATH = re.compile(r'/path/to/\S+|/Users/\S+')
 
 
 def clean(text):

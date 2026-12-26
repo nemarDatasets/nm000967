@@ -1,8 +1,8 @@
 # Review packet: zenodo_15186569
 
 - cid: zenodo:15186569 | family: snirf | census format: snirf | device: Artinis | licence: CC-BY-4.0 | census hours 18.72 | census participants 30
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_15186569/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/f39c2bb7ec/scripts/fnirs_bids (commit f39c2bb7ec)
+- BIDS tree: /path/to/storage/fnirs-bids-20261104/work/zenodo_15186569/bids
+- converter snapshot: /path/to/storage/fnirs-bids-20261104/code/f39c2bb7ec/scripts/fnirs_bids (commit f39c2bb7ec)
 - dataset config: none (template defaults)
 
 ## Gate report
@@ -112,7 +112,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR copy"
     }
   ],
   "SourceDatasets": [
@@ -200,7 +200,7 @@ sub-29	28	m	r	13	13	14	13	7	13
 ```
 # Resident physician mental workload assessed with fNIRS
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
