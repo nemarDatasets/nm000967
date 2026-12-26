@@ -14,7 +14,7 @@ R6=/path/to/storage/fnirs-bids-20261104
 WORK_ROOT="$ROOT/work"
 SCRATCH_DIR=${TMPDIR:-/tmp}
 ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104/work/$ID; W=$R6/work/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
-# fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches /work/mk_vb_<n> collided -> readfail)
+# Use a separate scratch directory for each verification batch.
 export MK_WORK=$SCRATCH_DIR/mkw_$ID; mkdir -p $MK_WORK
 [ "$(readlink -f $WORK_ROOT/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
