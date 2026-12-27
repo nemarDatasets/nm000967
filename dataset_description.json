@@ -5,7 +5,7 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Torres-Cuevas, Gerardo Enrique",
-    "Martínez-Jiménez, Mario Aurelio",
+    "Mart\u00ednez-Jim\u00e9nez, Mario Aurelio",
     "Guevara, Edgar"
   ],
   "ReferencesAndLinks": [
@@ -27,8 +27,8 @@
       "Version": "1.0.0"
     }
   ],
-  "HowToAcknowledge": "Please cite Torres-Cuevas, Gerardo Enrique, Martínez-Jiménez, Mario Aurelio, Guevara, Edgar. \"Resident physician mental workload assessed with fNIRS\". https://doi.org/10.5281/zenodo.19442640, and this NEMAR deposit.",
-  "Version": "1.0.13",
+  "HowToAcknowledge": "Please cite Torres-Cuevas, Gerardo Enrique, Mart\u00ednez-Jim\u00e9nez, Mario Aurelio, Guevara, Edgar. \"Resident physician mental workload assessed with fNIRS\". https://doi.org/10.5281/zenodo.19442640, and this NEMAR deposit.",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "Procedures were conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Hospital Central \"Dr. Ignacio Morones Prieto\" (CONBIOETICA-24-CEI-001-20160427). All participants provided written informed consent."
   ]

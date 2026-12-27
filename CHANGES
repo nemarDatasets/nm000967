@@ -1,3 +1,6 @@
+1.0.14	2026-12-27
+  - Add Upstream Version 2.0.0 (rev01) Comparison to README.md documenting forensic inspection of BIDS_compatible_rev01.zip (Zenodo 10.5281/zenodo.24124674): 180 SNIRF files contain 50 unambiguous unique payloads matching v1.0.0 and 48 cross-participant duplicate payload groups (130 repeated files). Retain the 50 unambiguous v1.0.0 recordings.
+
 1.0.13	2026-12-26
   - Added the Zenodo record URL and participant session count. Removed internal notes from NIRS sidecars and changed the converter to rebuild its inventory from the release.
 

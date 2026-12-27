@@ -47,3 +47,16 @@ The converter in code/conversion/ builds its file inventory from a local copy of
 ## Channel QC
 
 Marked 2 flat, partial-flat (>20% 1s windows), or ceiling-saturated (>=50% samples at min/max) channels as `status=bad` in `*_channels.tsv` with `status_description`.
+
+## Upstream Version 2.0.0 (rev01) Comparison
+
+Zenodo record `10.5281/zenodo.24124674` (v2.0.0) contains the exact same 12 source files (identical MD5 checksums) as v1.0.0 (`10.5281/zenodo.19442640`) plus one additional archive: `BIDS_compatible_rev01.zip` (`453,822,502` bytes, `md5:748eac4f29611a8114382caa4dc903af`, `1027` total entries, `180` `.snirf` files).
+
+Direct HDF5 `dataTimeSeries` SHA-256 comparison across all 180 `.snirf` files in `BIDS_compatible_rev01.zip` shows:
+
+- All 180 `.snirf` files have unique ZIP CRCs due to per-file `MeasurementDate`/`MeasurementTime` headers (e.g., `2025-03-27` / `19:03:01`), **not** unique signals.
+- Only **98 unique `dataTimeSeries` SHA-256 payloads** exist across the 180 files:
+  - **50 unambiguous payloads** appear exactly once and match our 50 retained v1.0.0 recordings (`overlap=50, v1_only=0`).
+  - **48 payloads** appear **more than once** across different participant/session labels (`appears_once=0`, `appears_gt1=48`, totaling `130` repeated files), e.g., `sub-01_ses-12h_task-lap_nirs.snirf` == `sub-15_ses-12h_task-lap_nirs.snirf`, and `sub-01_ses-24h_task-lap_nirs.snirf` == `sub-07`, `sub-23`, and `sub-27`.
+
+Because none of the 48 additional signal payloads in `rev01` can be unambiguously attributed to a single participant/session, this dataset retains the **50 unambiguous unique recordings** from v1.0.0.
