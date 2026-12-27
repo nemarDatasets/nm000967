@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "This BIDS-NIRS dataset contains 50 raw prefrontal continuous-wave fNIRS recordings from 22 resident physicians during a 24-hour shift, totaling about 5.19 hours. Recordings were made at three time points (0, 12 and 24 hours into the shift) during a laparoscopic trainer origami box folding task and eyes-closed rest. It is intended for studying mental workload and fatigue in medical residents. Recordings with duplicated signal arrays were excluded.",
-  "methods_description": "Prefrontal continuous-wave light intensity was recorded at 25 Hz with an Artinis Brite MKII system. The system had 10 sources and 8 detectors forming 24 source-detector pairs at 757 and 843 nm (48 channels). Participants performed the Origami Box Folding Exercise in a laparoscopic trainer and an eyes-closed resting task at three time points in a 24-hour shift. Events were derived from SNIRF markers, and the data were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Raw fNIRS recordings from resident physicians collected during a 24-hour shift to assess mental workload. The BIDS-NIRS subset contains 50 recordings from 22 participants, acquired at three time points during the shift (0, 12 and 24 hours). Tasks were a laparoscopic origami box-folding exercise and eyes-closed rest. Recordings with ambiguous duplicated signal arrays were excluded.",
+  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis Brite MKII at 25 Hz, using 10 sources and 8 detectors forming 24 source-detector pairs (48 channels) at 757 and 843 nm. Tasks were the Origami Box Folding Exercise in a laparoscopic trainer and eyes-closed rest, recorded at 0, 12 and 24 hours into a shift. Events were derived from SNIRF markers. Samples were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,19 +47,16 @@
       "term": "resident physicians"
     },
     {
-      "term": "laparoscopic simulation"
-    },
-    {
-      "term": "fatigue"
+      "term": "laparoscopic training"
     },
     {
       "term": "prefrontal cortex"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "shift work"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -103,5 +100,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "726a41dbeeaccce8010767efd08da40da933a30dee7491c6183947038be15e57"
+  "source_hash": "c6f31ba5be1e5d484bc22fa90442e4507349debf0cac026fc06d475fef3e72a5"
 }
