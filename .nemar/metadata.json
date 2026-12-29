@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resident physician mental workload assessed with fNIRS",
-  "description": "Raw fNIRS recordings from resident physicians collected during a 24-hour shift to assess mental workload. The BIDS-NIRS subset contains 50 recordings from 22 participants, acquired at three time points during the shift (0, 12 and 24 hours). Tasks were a laparoscopic origami box-folding exercise and eyes-closed rest. Recordings with ambiguous duplicated signal arrays were excluded.",
-  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis Brite MKII at 25 Hz, using 10 sources and 8 detectors forming 24 source-detector pairs (48 channels) at 757 and 843 nm. Tasks were the Origami Box Folding Exercise in a laparoscopic trainer and eyes-closed rest, recorded at 0, 12 and 24 hours into a shift. Events were derived from SNIRF markers. Samples were converted to BIDS without filtering or resampling.",
+  "description": "A BIDS-NIRS subset of 50 raw fNIRS recordings from 22 resident physicians collected across a 24-hour shift, totaling about 5.2 hours. Prefrontal continuous-wave recordings were acquired at three time points during a laparoscopic origami box folding task and an eyes-closed resting task, to assess mental workload. Recordings whose signal arrays were duplicated across participants, sessions or tasks in the source release were excluded, so only unambiguous recordings are retained.",
+  "methods_description": "Prefrontal continuous-wave fNIRS was recorded with an Artinis Brite MKII at 25 Hz. The montage had 10 sources and 8 detectors forming 24 pairs at 757 and 843 nm, giving 48 channels. Sessions took place at 0, 12 and 24 hours into a shift. Tasks were the Origami Box Folding Exercise in a laparoscopic trainer and eyes-closed rest. Events were derived from SNIRF markers. Samples were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,9 +54,6 @@
     },
     {
       "term": "shift work"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -87,7 +84,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.02 GB (107 files)"
+    "741 MB (57 files)"
   ],
   "formats": [
     ".html",
@@ -100,5 +97,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c6f31ba5be1e5d484bc22fa90442e4507349debf0cac026fc06d475fef3e72a5"
+  "source_hash": "10af9864747b0510b7ea2fe8e66e1e2ef8b0a2067ccd37f129df6d0ca1ef3e0e"
 }
