@@ -20,7 +20,7 @@ S8_D6 757	NIRSCWAMPLITUDE	S8	D6	757.0	n/a	good	n/a
 S9_D6 757	NIRSCWAMPLITUDE	S9	D6	757.0	n/a	good	n/a
 S6_D7 757	NIRSCWAMPLITUDE	S6	D7	757.0	n/a	good	n/a
 S8_D7 757	NIRSCWAMPLITUDE	S8	D7	757.0	n/a	good	n/a
-S8_D8 757	NIRSCWAMPLITUDE	S8	D8	757.0	n/a	good	n/a
+S8_D8 757	NIRSCWAMPLITUDE	S8	D8	757.0	n/a	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S9_D8 757	NIRSCWAMPLITUDE	S9	D8	757.0	n/a	bad	partial-flat >20% 1s windows
 S10_D8 757	NIRSCWAMPLITUDE	S10	D8	757.0	n/a	good	n/a
 S1_D1 843	NIRSCWAMPLITUDE	S1	D1	843.0	n/a	good	n/a
@@ -45,5 +45,5 @@ S9_D6 843	NIRSCWAMPLITUDE	S9	D6	843.0	n/a	good	n/a
 S6_D7 843	NIRSCWAMPLITUDE	S6	D7	843.0	n/a	good	n/a
 S8_D7 843	NIRSCWAMPLITUDE	S8	D7	843.0	n/a	good	n/a
 S8_D8 843	NIRSCWAMPLITUDE	S8	D8	843.0	n/a	good	n/a
-S9_D8 843	NIRSCWAMPLITUDE	S9	D8	843.0	n/a	good	n/a
+S9_D8 843	NIRSCWAMPLITUDE	S9	D8	843.0	n/a	bad	too little light: below 1% of the typical channel intensity in most of the recording, no heartbeat
 S10_D8 843	NIRSCWAMPLITUDE	S10	D8	843.0	n/a	good	n/a

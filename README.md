@@ -46,7 +46,13 @@ The converter in code/conversion/ builds its file inventory from a local copy of
 
 ## Channel QC
 
-Marked 2 flat, partial-flat (>20% 1s windows), or ceiling-saturated (>=50% samples at min/max) channels as `status=bad` in `*_channels.tsv` with `status_description`.
+In total 19 channel entries in 11 recordings have `status=bad`, with the reason in `status_description`.
+
+- Two were marked earlier as flat or partly flat: `S8_D8 757` in `sub-02_ses-03_task-resting` and `S9_D8 757` in `sub-05_ses-03_task-lap`.
+- Eight stay at the upper limit of the device. `sub-04_ses-03_task-lap`: `S10_D8 757`, `S10_D8 843`; `sub-07_ses-01_task-lap`: `S10_D8 757`, `S10_D8 843`; `sub-07_ses-01_task-resting`: `S10_D8 757`, `S10_D8 843`; `sub-15_ses-03_task-resting`: `S10_D8 757`, `S10_D8 843`.
+- Nine receive too little light, and neither of two tests finds a heartbeat. `sub-02_ses-03_task-lap`: `S8_D8 757`; `sub-05_ses-03_task-lap`: `S8_D8 757`, `S9_D8 843`; `sub-05_ses-03_task-resting`: `S8_D8 757`, `S9_D8 757`, `S9_D8 843`; `sub-06_ses-02_task-resting`: `S10_D8 757`; `sub-14_ses-03_task-lap`: `S8_D7 757`; `sub-19_ses-01_task-lap`: `S1_D1 757`.
+
+Two more receive little light but show a heartbeat in one of the tests and stay `good`: `S10_D8 757` in `sub-06_ses-02_task-lap` and `S6_D7 757` in `sub-14_ses-03_task-lap`.
 
 ## Upstream Version 2.0.0 (rev01) Comparison
 
@@ -54,7 +60,7 @@ Zenodo record `10.5281/zenodo.24124674` (v2.0.0) contains the exact same 12 sour
 
 Direct HDF5 `dataTimeSeries` SHA-256 comparison across all 180 `.snirf` files in `BIDS_compatible_rev01.zip` shows:
 
-- All 180 `.snirf` files have unique ZIP CRCs due to per-file `MeasurementDate`/`MeasurementTime` headers (e.g., `2025-03-27` / `19:03:01`), **not** unique signals.
+- All 180 `.snirf` files have unique ZIP CRCs, but their signals are **not** unique.
 - Only **98 unique `dataTimeSeries` SHA-256 payloads** exist across the 180 files:
   - **50 unambiguous payloads** appear exactly once and match our 50 retained v1.0.0 recordings (`overlap=50, v1_only=0`).
   - **48 payloads** appear **more than once** across different participant/session labels (`appears_once=0`, `appears_gt1=48`, totaling `130` repeated files), e.g., `sub-01_ses-12h_task-lap_nirs.snirf` == `sub-15_ses-12h_task-lap_nirs.snirf`, and `sub-01_ses-24h_task-lap_nirs.snirf` == `sub-07`, `sub-23`, and `sub-27`.
