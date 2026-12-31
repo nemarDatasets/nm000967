@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000967-blue)](https://doi.org/10.82901/nemar.nm000967)
+
 # Resident physician mental workload assessed with fNIRS
 
 This BIDS-NIRS subset contains 50 raw fNIRS recordings from 22 resident physicians during a 24-hour shift. The recordings total 5.1947 hours. Coverage varies by participant and session.
